@@ -1,0 +1,41 @@
+                                            BEG periods sorted by (act, beg)                                            
+
+  Obs  ACT    BEG  PERIOD
+    1    1  22281  !
+    2    1  22283  "
+    3    1  22285  #
+    4    2  22285  !
+    5    2  22286  "
+    6    2  22287  #
+    7    3  22291  !
+    8    4  22350  !
+
+                                            END periods sorted by (act, end)                                            
+
+  Obs  ACT    END  PERIOD
+    1    1  22283  !
+    2    1  22285  "
+    3    1  22287  #
+    4    2  22288  #
+    5    2  22289  "
+    6    2  22290  !
+    7    3  22293  !
+    8    4  22352  !
+
+                                Payment time series sorted by (act, day) — first 10 rows                                
+
+  Obs  ACT        DAY  PAYMNT
+    1    1  01JAN2021      32
+    2    1  02JAN2021      92
+    3    1  03JAN2021      11
+    4    1  04JAN2021      87
+    5    1  05JAN2021      29
+    6    1  06JAN2021      64
+    7    1  07JAN2021       7
+    8    1  08JAN2021      55
+    9    1  09JAN2021       1
+   10    1  10JAN2021      55
+
+... 35 more observations (showing 10 of 45)
+
+

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_merge_payment_keintz",
+  "source_file": "utl-select-high-payment-periods-and-generating-code-with-do_over-and-dosubl.sas",
+  "source_blob_sha": null,
+  "source_commit": null,
+  "tier": "real_data",
+  "notes": "Exercises the Jablonski robust solution's data preparation: builds sorted BEG and END datasets from overlapping date ranges (havDteB, havDteE) and sorts the payment time series havMth by (act, day). Uses the repo's overlapping-period metadata (8 rows, 4 accounts with multiple overlapping ranges). Demonstrates PROC SORT on date-range datasets derived directly from the repo."
+}

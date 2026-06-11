@@ -1,0 +1,27 @@
+                                Selected high-payment records for active account periods                                
+
+  Obs        DAY  PAYMNT
+    1  02JAN2021      92
+    2  09JAN2021       1
+    3  13JAN2021       5
+
+                                           Full payment time series (havMth)                                            
+
+  Obs        DAY  PAYMNT  ACT
+    1  01JAN2021      32    3
+    2  02JAN2021      92    1
+    3  03JAN2021      11    2
+    4  04JAN2021      87    3
+    5  05JAN2021      29    1
+    6  06JAN2021      64    2
+    7  07JAN2021       7    3
+    8  08JAN2021      55    1
+    9  09JAN2021       1    2
+   10  10JAN2021      55    3
+   11  11JAN2021      69    1
+   12  12JAN2021      86    2
+   13  13JAN2021       5    3
+   14  14JAN2021      10    1
+   15  15JAN2021      61    2
+
+

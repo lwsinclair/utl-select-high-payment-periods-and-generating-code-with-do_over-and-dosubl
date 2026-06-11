@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_dosubl_payment_filter",
+  "source_file": "utl-select-high-payment-periods-and-generating-code-with-do_over-and-dosubl.sas",
+  "source_blob_sha": null,
+  "source_commit": null,
+  "tier": "real_data",
+  "notes": "Exercises the core payment-period filtering logic from the repo: given account metadata (act, beg, end) and a daily payment time series (havMth), selects records matching each account's active date range via PROC SQL WHERE clause. The script derives directly from the repo's havDte and havMth datasets and the same account/date values used in all four solutions."
+}

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-06-11T22:36:00Z",
+  "_captured_run_id": "r_019eb8d15dd7753283d56b8ed715e56d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote havDte (8 rows, 4 columns).",
+    "NOTE: Wrote havDteB (8 rows, 4 columns).",
+    "NOTE: Wrote havDteE (8 rows, 4 columns).",
+    "NOTE: Wrote havMth (45 rows, 3 columns).",
+    "NOTE: PROC PRINT completed: 8 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

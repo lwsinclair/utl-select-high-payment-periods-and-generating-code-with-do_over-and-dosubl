@@ -1,0 +1,48 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA havDte
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote havDte (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA havMth
+
+
+NOTE: Wrote havMth (45 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=havDte
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 8 rows from havDte.
+NOTE: Wrote havDteB (8 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=havDte
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 8 rows from havDte.
+NOTE: Wrote havDteE (8 rows, 4 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=havMth
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 45 rows from havMth.
+NOTE: Wrote havMth (45 rows, 3 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=havDteB
+
+NOTE: PROC PRINT completed: 8 observations printed, 3 variables
+NOTE: PROC PRINT data=havDteE
+
+NOTE: PROC PRINT completed: 8 observations printed, 3 variables
+NOTE: PROC PRINT data=havMth
+
+NOTE: PROC PRINT completed: 10 observations printed, 3 variables
+
